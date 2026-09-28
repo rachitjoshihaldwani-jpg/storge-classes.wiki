@@ -46,7 +46,7 @@ Allows a class member to be modified even inside a const object.
 
 mutable int visits;
 
-6. thread_local
+**6. thread_local**
 
 Creates a separate copy of a variable for each thread in a multithreaded program.
 
